@@ -106,7 +106,7 @@ Focus: AI, Software Engineering, Cloud Computing
 
 # 🤝 Let's Connect
 
-📧 Email: your_email@gmail.com  
+📧 Email: huytranhh3@gmail.com  
 🌏 Languages: Vietnamese | English | Japanese  
 
 ---
