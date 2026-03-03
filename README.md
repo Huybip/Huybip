@@ -3,7 +3,7 @@
 
 <div align="center">
 
-# 👋 こんにちは、Huybip です！
+# 👋 こんにちは、チャン・クオック・フイ です！
 
 ![AI ENGINEER](https://img.shields.io/badge/AI_ENGINEER-8A2BE2?style=for-the-badge)
 ![FULLSTACK_DEVELOPER](https://img.shields.io/badge/FULLSTACK_DEVELOPER-1ABC9C?style=for-the-badge)
@@ -17,7 +17,7 @@
 
 # 🧠 About Me
 
-Xin chào! Tôi là **Huybip**, sinh viên CNTT định hướng trở thành:
+Xin chào! Tôi là **Trần Quốc Huy**, sinh viên CNTT định hướng trở thành:
 
 - 🤖 **AI Engineer** (Machine Learning Systems)
 - 💻 **Full-Stack Developer** (Web Applications)
