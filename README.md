@@ -39,13 +39,14 @@ Focus: AI, Software Engineering, Cloud Computing
 # 🚀 Featured Projects
 
 ### 🤖 AI Projects
-- 🧠 PulsePredict – ML dự đoán dữ liệu sức khỏe  
-- 📷 Sign Language Recognition – AI nhận diện ký hiệu  
+- 📷 ALPR – Automatic License Plate Recognition - nhận diện biển số xe biển số xe tự động
+- 🧠 Web hỗ trợ học tập tích hợp AI – AI hỗ trợ học tập  
 
 ### 🌐 Full-Stack Projects
-- 🌍 SocialHub Web – Mạng xã hội mini  
-- 📱 YouTube Clone (Flutter + Firebase)  
-- 🛒 E-commerce Web (React + Node.js)  
+- 🌍     
+- 📱 Music Application (Flutter)  
+- 🛒 Zunef Web (React + Node.js)
+- 🛒 BanmyShop (Bread Shop) (Laravel + PHP + MySQL)
 
 ---
 
