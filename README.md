@@ -1,8 +1,12 @@
  <escape><!-- ===================== HEADER ===================== --></escape>
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=HUYBIP&fontSize=75&color=0:6C63FF,50:00C9FF,100:7B2FF7&stroke=FFFFFF&strokeWidth=1&fontColor=FFFFFF&animation=fadeIn&desc=AI%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=18&descAlignY=75" width="100%" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:00C9FF,100:7B2FF7&height=300&section=header&text=HUYBIP&fontSize=90&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=AI%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=20&descAlignY=60"
+    width="100%"
+    alt="HUYBIP - AI Engineer and Full-Stack Developer"
+  />
+</div>
 
 # Hi there! I'm Trần Quốc Huy 👋
 
