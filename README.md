@@ -1,123 +1,167 @@
-<!-- ===================== AI BANNER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00C9FF&height=220&section=header&text=Huybip%20-%20AI%20Engineer%20%7C%20Full-Stack%20Developer&fontSize=30&fontColor=ffffff&animation=fadeIn" />
+ <escape><!-- ===================== HEADER ===================== --></escape>
 
 <div align="center">
 
-# 👋 こんにちは、チャン・クオック・フイ です！
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=HUYBIP&fontSize=75&color=0:6C63FF,50:00C9FF,100:7B2FF7&stroke=FFFFFF&strokeWidth=1&fontColor=FFFFFF&animation=fadeIn&desc=AI%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=18&descAlignY=75" width="100%" />
 
-![AI ENGINEER](https://img.shields.io/badge/AI_ENGINEER-8A2BE2?style=for-the-badge)
-![FULLSTACK_DEVELOPER](https://img.shields.io/badge/FULLSTACK_DEVELOPER-1ABC9C?style=for-the-badge)
-![JAPAN_TECH](https://img.shields.io/badge/JAPAN_TECH_ORIENTED-FF4B4B?style=for-the-badge)
+# Hi there! I'm Trần Quốc Huy 👋
 
-🎓 AI Engineer | 💻 Full-Stack Developer | 🇯🇵 Japan Tech Enthusiast
+### 🤖 AI Engineer | 🌐 Full-Stack Developer | 🇯🇵 Japan Tech Enthusiast
+
+*Building intelligent applications by combining AI, Web Technologies and Software Engineering.*
+
+<p>
+<a href="https://github.com/Huybip">
+<img src="https://img.shields.io/badge/GitHub-Huybip-181717?style=for-the-badge&logo=github" />
+</a>
+<img src="https://img.shields.io/badge/Focus-AI%20%26%20AI%20Agents-7B61FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Development-Full--Stack-00C9A7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Japanese-JLPT%20N3-BC002D?style=for-the-badge" />
+</p>
 
 </div>
 
 ---
 
-# 🧠 About Me
+## 🧑‍💻 About Me
 
-Xin chào! Tôi là **Trần Quốc Huy**, sinh viên CNTT định hướng trở thành:
+Hello! I'm **Trần Quốc Huy**, an Information Technology student at **Phenikaa University**, passionate about Artificial Intelligence and Software Development.
 
-- 🤖 **AI Engineer** (Machine Learning Systems)
-- 💻 **Full-Stack Developer** (Web Applications)
-- ☁ Cloud & DevOps oriented
+My main interests are building intelligent systems, developing AI-powered web applications and exploring practical applications of AI technologies.
 
-Tôi muốn xây dựng những hệ thống:
-> Thông minh – Có khả năng scale – Tạo giá trị thực tế cho người dùng.
+- 🤖 Exploring **AI Agents, LLMs, RAG and Machine Learning**.
+- 🌐 Developing modern **Full-Stack Web Applications**.
+- 🧠 Researching how to integrate AI capabilities into real-world web platforms.
+- ⚙️ Exploring AI workflows, intelligent automation and scalable system architectures.
+- 🇯🇵 Interested in Japanese technology and working in an international environment.
 
----
+> My goal is to bridge the gap between Artificial Intelligence and Software Engineering to build practical, intelligent and scalable applications.
 
-# 🎓 Education
+## 🎓 Education & Certifications
 
-🏫 Phenikaa University (2023 – 2027)  
-Major: ICT  
-Focus: AI, Software Engineering, Cloud Computing  
+| Category | Information |
+|---|---|
+| 🎓 University | Phenikaa University |
+| 📚 Major | Information Technology |
+| 📅 Academic Period | 2023 – 2027 |
+| 🇯🇵 Japanese | JLPT N3 Certificate |
+| 🎯 Career Direction | AI Engineering & Full-Stack Development |
 
----
+## 🚀 Featured Projects
 
-# 🚀 Featured Projects
+### 🤖 Artificial Intelligence & AI Agent
 
-### 🤖 AI Projects
-- 📷 ALPR – Automatic License Plate Recognition - nhận diện biển số xe biển số xe tự động
-- 🧠 Web hỗ trợ học tập tích hợp AI – AI hỗ trợ học tập  
+Projects and explorations focused on intelligent systems and practical AI applications.
 
-### 🌐 Full-Stack Projects
-- 🌍     
-- 📱 Music Application (Flutter)  
-- 🛒 Zunef Web (React + Node.js)
-- 🛒 BanmyShop (Bread Shop) (Laravel + PHP + MySQL)
+- **ALPR – Automatic License Plate Recognition:** An AI-powered system for automatic vehicle license plate recognition.
+- **AI University Assistant:** An intelligent learning assistant exploring AI Agent capabilities for academic support.
+- **AI Agent Applications:** Exploring autonomous workflows, LLM-based reasoning, tool calling and intelligent task automation.
+- **AI-powered Web Integration:** Researching and developing approaches to integrate AI Agents and LLM capabilities into web applications.
 
----
+### 🌐 Full-Stack & Application Development
 
-# ⚡ Tech Stack & Skills
+Building web and cross-platform applications with modern technologies.
 
-## 🤖 AI & Data
-![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-orange?style=for-the-badge&logo=tensorflow)
-![ScikitLearn](https://img.shields.io/badge/ScikitLearn-yellow?style=for-the-badge&logo=scikitlearn)
-![Pandas](https://img.shields.io/badge/Pandas-black?style=for-the-badge&logo=pandas)
+- **Zunef Web:** Web application developed using React and Node.js.
+- **BanmyShop:** Online bread shop built with Laravel, PHP and MySQL.
+- **Music Application:** Cross-platform mobile application developed using Flutter.
 
-## 🌐 Frontend
-![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
-![HTML5](https://img.shields.io/badge/HTML-orange?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3)
+## 🧠 Research & Technical Interests
 
-## 🛠 Backend
-![FastAPI](https://img.shields.io/badge/FastAPI-teal?style=for-the-badge&logo=fastapi)
-![SpringBoot](https://img.shields.io/badge/SpringBoot-brightgreen?style=for-the-badge&logo=springboot)
-![Laravel](https://img.shields.io/badge/Laravel-red?style=for-the-badge&logo=laravel)
-![NodeJS](https://img.shields.io/badge/NodeJS-green?style=for-the-badge&logo=node.js)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
+Currently focusing on the intersection of AI and Web Development.
 
-## ☁ Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-black?style=for-the-badge&logo=amazonaws)
-![Docker](https://img.shields.io/badge/Docker-blue?style=for-the-badge&logo=docker)
-![Git](https://img.shields.io/badge/Git-red?style=for-the-badge&logo=git)
+| Research Area | Topics |
+|---|---|
+| 🤖 AI Agents | Agent Architecture, Tool Calling, Multi-step Workflows |
+| 🧠 LLM Engineering | Prompt Engineering, Context Management, RAG |
+| 🔗 AI Integration | Integrating LLM APIs and AI Agents into Web Applications |
+| 🗄️ Data & Retrieval | Vector Databases, Embeddings, Semantic Search |
+| ⚙️ Backend Engineering | API Design, System Architecture, AI Orchestration |
+| 🌐 Full-Stack | Building end-to-end AI-powered web platforms |
 
----
+**My current research direction:**
 
-# 📊 GitHub Stats
+Exploring how to design web applications where AI is more than a chatbot — an intelligent component capable of understanding user requests, interacting with application data, invoking tools and supporting complex workflows.
 
-![Huybip's GitHub stats](https://github-readme-stats.vercel.app/api?username=Huybip&show_icons=true&theme=tokyonight)
+## ⚡ Tech Stack
 
----
+<div align="center">
 
-# 🔥 Contribution Streak
+### 🤖 AI & Machine Learning
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Huybip&theme=tokyonight)
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
 
----
+### 🧠 AI Agent & LLM Ecosystem
 
-# 🏆 Achievements
+<img src="https://img.shields.io/badge/LLM-Engineering-7B61FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-Systems-00A6ED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI-Agent-FF8C42?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Vector-Database-00A67E?style=for-the-badge" />
 
-![Trophy](https://github-profile-trophy.vercel.app/?username=Huybip&theme=tokyonight&row=1&column=6)
+### 🌐 Frontend Development
 
----
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite" />
 
-# 🎯 Career Roadmap
+### ⚙️ Backend Development
 
-- 🚀 Chuyên sâu AI Systems & ML Engineering
-- 🌍 Xây dựng Full-Stack scalable architecture
-- 🇯🇵 Làm việc tại môi trường công nghệ Nhật Bản
-- 🔥 Kết hợp AI + Web để tạo sản phẩm thực tế
+<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,java,spring,php,laravel" />
 
----
+### 🗄️ Database & Infrastructure
 
-# 🤝 Let's Connect
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,docker,aws,git,github" />
 
-📧 Email: huytranhh3@gmail.com  
-🌏 Languages: Vietnamese | English | Japanese  
+</div>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Huybip&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Huybip&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Huybip&theme=tokyonight&hide_border=true" />
+
+<img width="90%" src="https://github-profile-trophy.vercel.app/?username=Huybip&theme=tokyonight&no-frame=true&row=1&column=6" />
+
+</div>
+
+## 🎯 Career Goals
+
+- 🤖 Become an AI Engineer specializing in AI Agents and LLM-powered systems.
+- 🧠 Deepen my knowledge of Machine Learning and AI Engineering.
+- 🌐 Build intelligent web applications with practical AI integration.
+- ⚙️ Develop scalable backend systems and modern software architectures.
+- 🇯🇵 Improve my Japanese and pursue opportunities in Japan's technology industry.
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="mailto:huytranhh3@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/Huybip">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" />
+</a>
+
+**Languages**
+
+🇻🇳 Vietnamese · 🇬🇧 English · 🇯🇵 Japanese (JLPT N3)
+
+</div>
 
 ---
 
 <div align="center">
 
-⭐ Future AI Engineer & Full-Stack Developer  
-🔥 Building Intelligent Systems for Real World
+### ✨ Turning Ideas into Intelligent Applications
+
+*AI • AI Agents • LLM • Full-Stack Development*
+
+**Building the future, one intelligent application at a time.** 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,100:00C9FF&height=120&section=footer" width="100%" />
 
 </div>
-
-<!-- ===================== FOOTER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:8A2BE2&height=120&section=footer"/>
