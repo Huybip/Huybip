@@ -122,9 +122,9 @@ Exploring how to design web applications where AI is more than a chatbot — an 
 
 <img width="40%" src="https://github-readme-stats.vercel.app/api?username=Huybip&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Huybip&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Huybip&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img width="80%" src="https://streak-stats.demolab.com?user=Huybip&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=Huybip&theme=tokyonight&hide_border=true" />
 
 <img width="90%" src="https://github-profile-trophy.vercel.app/?username=Huybip&theme=tokyonight&no-frame=true&row=1&column=6" />
 
